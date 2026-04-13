@@ -31,3 +31,7 @@ Este proyecto es parte de un desafío académico y no incluye funcionalidades re
 
 HITO 2:
 Se agrega el register y el login
+
+HITO 3:
+Carrito de compras
+En este hito se implementa la lógica de un carrito de compras dinámico utilizando React.
